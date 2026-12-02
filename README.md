@@ -7,20 +7,21 @@ Ear training app for Hindustani classical music.
 </p>
 
 Students as well as fans of classical music can benefit from having a
-well-trained ear that is capable of distinguishing and identifying different
-scales, and notes within a given scale.
+well-trained ear that is capable of identifying notes within a given scale.
 
-This app can complement an ear training regimen by playing notes and then
-quizzing users to identify them. This can help users develop relative pitch,
-which is known to be a learnable skill, even in adulthood.
+This app can complement a ear training regimen by playing notes and then
+quizzing users to identify them. This helps develop relative pitch, which is
+known to be a learnable skill, even in adulthood.
 
-This is a native Android (kotlin) app, under the permissable MIT licence. Bug
-reports and feature requests are welcome. PRs are not.
+The name is a common word play in Marathi, formed by mixing कान (ear) and तानसेन
+(one of the singers in Akbar's court). Someone with a good ear is called कानसेन.
+
+This is a native Android (kotlin) app, under the MIT licence. Bug reports and
+feature requests are welcome. PRs are not.
 
 ## Installation
 
-Requires Android 8.0 or newer. The downloadable APK is **debug-signed**, not
-unsigned, and is distributed outside Google Play.
+Requires Android 8.0 or newer.
 
 1. Download the APK from the
    [latest release](https://github.com/abhijeetbodas2001/kansen/releases/latest).

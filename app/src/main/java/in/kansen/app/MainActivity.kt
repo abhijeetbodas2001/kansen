@@ -278,12 +278,26 @@ private fun Kansen(player: TonePlayer, onLanguageChange: (String) -> Unit) {
                         val appVersion = remember(context) {
                             context.packageManager.getPackageInfo(context.packageName, 0).versionName.orEmpty()
                         }
-                        Text(
-                            stringResource(R.string.app_version, appVersion),
-                            modifier = Modifier.align(Alignment.CenterHorizontally),
-                            style = MaterialTheme.typography.bodySmall,
-                            color = scheme.onSurfaceVariant,
-                        )
+                        SettingsSection(stringResource(R.string.settings_about)) {
+                            SelectionContainer {
+                                Column(Modifier.fillMaxWidth().padding(16.dp),
+                                    verticalArrangement = Arrangement.spacedBy(16.dp)) {
+                                    Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                                        Text(stringResource(R.string.developer_label),
+                                            style = MaterialTheme.typography.labelLarge, color = scheme.onSurfaceVariant)
+                                        Text(stringResource(R.string.developer_name), style = MaterialTheme.typography.bodyLarge)
+                                    }
+                                    Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                                        Text(stringResource(R.string.email_label),
+                                            style = MaterialTheme.typography.labelLarge, color = scheme.onSurfaceVariant)
+                                        Text(stringResource(R.string.developer_email), style = MaterialTheme.typography.bodyMedium)
+                                    }
+                                    HorizontalDivider(color = scheme.outlineVariant)
+                                    Text(stringResource(R.string.app_version, appVersion),
+                                        style = MaterialTheme.typography.bodySmall, color = scheme.onSurfaceVariant)
+                                }
+                            }
+                        }
                     }
                 } else if (page == "training") {
                     CenteredActions {

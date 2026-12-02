@@ -1,4 +1,8 @@
 <resources>
+    <string name="settings_about">अ‍ॅपविषयी</string>
+    <string name="developer_label">विकसक</string>
+    <string name="email_label">ईमेल</string>
+
     <string name="settings_updates">अद्यतने</string>
     <string name="check_updates">अद्यतने तपासा</string>
     <string name="update_checking">तपासत आहे…</string>
