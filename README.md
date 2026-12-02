@@ -16,7 +16,8 @@ known to be a learnable skill, even in adulthood.
 The name is a common word play in Marathi, formed by mixing कान (ear) and तानसेन
 (one of the singers in Akbar's court). Someone with a good ear is called कानसेन.
 
-This is a native Android (kotlin) app, under the MIT licence. Bug reports and
+This is a native Android (kotlin) app, under the MIT licence. It does not need
+any permissions to run and does not collect any user data. Bug reports and
 feature requests are welcome. PRs are not.
 
 ## Installation
@@ -30,4 +31,4 @@ Requires Android 8.0 or newer.
    using. This is usually under **Apps → Special app access → Install unknown
    apps**; wording varies by device.
 1. Return to the APK and tap **Install**. If Google Play Protect offers to scan
-   the app, allow the scan and follow the result. Keep Play Protect enabled.
+   the app, allow the scan and follow the result. The scan should pass.
