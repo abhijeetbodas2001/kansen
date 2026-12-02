@@ -88,7 +88,6 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
-        cleanUpdateCache(this)
         player = TonePlayer(this) {
             Toast.makeText(this, R.string.audio_error, Toast.LENGTH_SHORT).show()
         }
@@ -271,9 +270,6 @@ private fun Kansen(player: TonePlayer, onLanguageChange: (String) -> Unit) {
                                 title = stringResource(R.string.manual),
                                 onClick = { page = "manual" },
                             )
-                        }
-                        SettingsSection(stringResource(R.string.settings_updates)) {
-                            UpdateSettingsRow()
                         }
                         val appVersion = remember(context) {
                             context.packageManager.getPackageInfo(context.packageName, 0).versionName.orEmpty()
